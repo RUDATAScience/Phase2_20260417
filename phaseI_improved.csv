@@ -1,0 +1,43 @@
+﻿delta,method,rej_rate,cap_rate
+0.0,BF k50,0.0575,94.25
+0.0,BF k100,0.1325,86.75
+0.0,sigma-adapt,0.1025,89.75
+0.0,Constrained,0.0275,97.25
+0.0,Penalized,0.0375,96.25
+0.0,sigma-informed,0.11,89.0
+0.02,BF k50,0.015,98.5
+0.02,BF k100,0.0875,91.25
+0.02,sigma-adapt,0.0625,93.75
+0.02,Constrained,0.0025,99.75
+0.02,Penalized,0.0025,99.75
+0.02,sigma-informed,0.0675,93.25
+0.05,BF k50,0.0075,99.25
+0.05,BF k100,0.1225,87.75
+0.05,sigma-adapt,0.0575,94.25
+0.05,Constrained,0.0025,99.75
+0.05,Penalized,0.0025,99.75
+0.05,sigma-informed,0.0825,91.75
+0.07,BF k50,0.015,98.5
+0.07,BF k100,0.205,79.5
+0.07,sigma-adapt,0.105,89.5
+0.07,Constrained,0.0,100.0
+0.07,Penalized,0.0,100.0
+0.07,sigma-informed,0.1475,85.25
+0.1,BF k50,0.045,95.5
+0.1,BF k100,0.33,67.0
+0.1,sigma-adapt,0.2075,79.25
+0.1,Constrained,0.0,100.0
+0.1,Penalized,0.0,100.0
+0.1,sigma-informed,0.2525,74.75
+0.15,BF k50,0.21,79.0
+0.15,BF k100,0.7225,27.750000000000004
+0.15,sigma-adapt,0.59,41.0
+0.15,Constrained,0.0,100.0
+0.15,Penalized,0.0,100.0
+0.15,sigma-informed,0.655,34.5
+0.2,BF k50,0.6125,38.75
+0.2,BF k100,0.925,7.5
+0.2,sigma-adapt,0.895,10.5
+0.2,Constrained,0.0,100.0
+0.2,Penalized,0.0,100.0
+0.2,sigma-informed,0.91,9.0
